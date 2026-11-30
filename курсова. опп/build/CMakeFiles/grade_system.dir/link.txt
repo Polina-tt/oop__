@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/grade_system.dir/link.d CMakeFiles/grade_system.dir/src/main.cpp.o CMakeFiles/grade_system.dir/src/Subject.cpp.o CMakeFiles/grade_system.dir/src/Grade.cpp.o CMakeFiles/grade_system.dir/src/Student.cpp.o CMakeFiles/grade_system.dir/src/StudentGroup.cpp.o -o grade_system
